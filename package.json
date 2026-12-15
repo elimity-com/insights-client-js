@@ -7,13 +7,13 @@
   },
   "description": "Client for connector interactions with an Elimity Insights server",
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@hey-api/openapi-ts": "^0.99.0",
     "@types/pako": "^2.0.3",
-    "@typescript-eslint/eslint-plugin": "^8.73.0",
-    "@typescript-eslint/parser": "^8.73.0",
-    "eslint": "^8.57.1",
+    "eslint": "^10.16.0",
     "prettier": "^3.3.3",
-    "typescript": "^5.6.2"
+    "typescript": "^5.6.2",
+    "typescript-eslint": "^8.75.0"
   },
   "files": [
     "dist"

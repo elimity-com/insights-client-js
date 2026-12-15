@@ -1,9 +1,11 @@
 {
   "compilerOptions": {
+    "checkJs": true,
     "declaration": true,
     "module": "Node16",
     "outDir": "dist",
     "strict": true,
     "target": "ES2022"
-  }
+  },
+  "exclude": ["dist", "example"]
 }
